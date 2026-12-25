@@ -11,7 +11,7 @@ A Python CLI tool built with Pandas and NumPy to inspect datasets, detect missin
 
 ## Setup & Run (Windows PowerShell)
 ```powershell
-git clone git@github.com:berasusmit859-hash/dataset-health-checker.git
+git clone https://github.com/berasusmit859-hash/dataset-health-checker.git
 cd dataset-health-checker
 python -m venv .venv
 .venv\Scripts\Activate.ps1
